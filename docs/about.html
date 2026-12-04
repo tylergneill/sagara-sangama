@@ -5,6 +5,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>About — Sāgarasaṅgama</title>
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+  <!-- PNG fallbacks: some clients (iMessage, older browsers) ignore SVG icons. -->
+  <link rel="icon" href="./assets/favicon-48.png" type="image/png" sizes="48x48" />
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
+  <!-- Link-preview card (Open Graph + Twitter). Scrapers need absolute URLs.
+       og-image.png is a 1200px-wide screenshot of the landing page. -->
+  <meta name="description" content="A virtual meeting of oceans for large online Sanskrit e-text collections." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Sāgarasaṅgama" />
+  <meta property="og:title" content="About — Sāgarasaṅgama" />
+  <meta property="og:description" content="A virtual meeting of oceans for large online Sanskrit e-text collections." />
+  <meta property="og:url" content="https://sagarasangama.info/about.html" />
+  <meta property="og:image" content="https://sagarasangama.info/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="731" />
+  <meta property="og:image:alt" content="The Sāgarasaṅgama landing page, linking the three Sanskrit e-text Atlases" />
+  <meta name="twitter:card" content="summary_large_image" />
   <!-- See index.html: same three subsets, since the gloss heading here is
        Devanagari and the headings carry IAST diacritics. -->
   <link rel="preload" as="font" type="font/woff2" crossorigin
