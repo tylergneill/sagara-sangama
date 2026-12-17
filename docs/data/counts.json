@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-17T18:28:59+00:00",
+  "generated": "2026-12-17T19:03:02+00:00",
   "note": "text_count from each Atlas's docs/data/tree.json all_stats; snapshot figures, not live",
   "total_texts": 19358,
-  "total_iast_bytes": 3325594843,
+  "total_iast_bytes": 3307683068,
   "sized_atlases": 3,
   "atlases": [
     {
@@ -15,9 +15,9 @@
       "noun": "texts",
       "texts": 3790,
       "nodes": 26836,
-      "iast_bytes": 828135855,
+      "iast_bytes": 810224080,
       "sized": null,
-      "avg_iast_bytes": 218505.50263852242,
+      "avg_iast_bytes": 213779.4406332454,
       "pdfs": 545,
       "last_changed": "2026-11-30T14:52:47Z",
       "sourced": "2026-12-01"
