@@ -1,8 +1,8 @@
 {
-  "generated": "2026-11-17T16:25:02+00:00",
+  "generated": "2026-12-17T18:28:59+00:00",
   "note": "text_count from each Atlas's docs/data/tree.json all_stats; snapshot figures, not live",
-  "total_texts": 19291,
-  "total_iast_bytes": 3319214297,
+  "total_texts": 19358,
+  "total_iast_bytes": 3325594843,
   "sized_atlases": 3,
   "atlases": [
     {
@@ -13,14 +13,14 @@
       "atlas_url": "https://tylergneill.github.io/sanskrit-wikisource-atlas",
       "repo": "https://github.com/tylergneill/sanskrit-wikisource-atlas",
       "noun": "texts",
-      "texts": 3785,
-      "nodes": 26829,
-      "iast_bytes": 823492720,
+      "texts": 3790,
+      "nodes": 26836,
+      "iast_bytes": 828135855,
       "sized": null,
-      "avg_iast_bytes": 217567.42932628797,
-      "pdfs": 543,
-      "last_changed": "2026-10-31T17:57:38Z",
-      "sourced": "2026-11-01"
+      "avg_iast_bytes": 218505.50263852242,
+      "pdfs": 545,
+      "last_changed": "2026-11-30T14:52:47Z",
+      "sourced": "2026-12-01"
     },
     {
       "slug": "e-bharatisampat-atlas",
@@ -30,14 +30,14 @@
       "atlas_url": "https://tylergneill.github.io/e-bharatisampat-atlas",
       "repo": "https://github.com/tylergneill/e-bharatisampat-atlas",
       "noun": "texts",
-      "texts": 5573,
-      "nodes": 11212,
-      "iast_bytes": 2360461684,
-      "sized": 5573,
-      "avg_iast_bytes": 423553.1462408039,
-      "pdfs": 9567,
+      "texts": 5574,
+      "nodes": 11238,
+      "iast_bytes": 2361094076,
+      "sized": 5574,
+      "avg_iast_bytes": 423590.61284535343,
+      "pdfs": 9593,
       "last_changed": null,
-      "sourced": "2026-11-11"
+      "sourced": "2026-11-10"
     },
     {
       "slug": "sanskrit-documents-atlas",
@@ -47,14 +47,14 @@
       "atlas_url": "https://tylergneill.github.io/sanskrit-documents-atlas",
       "repo": "https://github.com/tylergneill/sanskrit-documents-atlas",
       "noun": "texts",
-      "texts": 9933,
-      "nodes": 9935,
-      "iast_bytes": 135259893,
+      "texts": 9994,
+      "nodes": 9995,
+      "iast_bytes": 136364912,
       "sized": null,
-      "avg_iast_bytes": 13617.22470552703,
+      "avg_iast_bytes": 13644.678006804083,
       "pdfs": 887,
       "last_changed": null,
-      "sourced": "2026-11-16"
+      "sourced": "2026-11-10"
     }
   ]
 }
