@@ -483,11 +483,13 @@ def sanskritdocuments(root):
     if not r.present:
         return r
     # Tier 1 is cheap to redo and cheaper to rebuild: the catalogue is a pure
-    # function of the cached listings, so a truncated one is a local repair.
-    r.corpus("listings cache", "data/metadata_cache/listings", pattern="*.html",
+    # function of the cached topic pages, so a truncated one is a local repair.
+    # The Atlas keeps them in `metadata_cache/topics/` (the `/sanskrit/<topic>/`
+    # pages) beside `metadata_cache/locations/` (the folder indexes).
+    r.corpus("topics cache", "data/metadata_cache/topics", pattern="*.html",
              step="sd-fetch-metadata")
     r.artifact("catalogue", "data/catalogue.jsonl",
-               inputs=["data/metadata_cache/listings"], step="sd-build-catalogue")
+               inputs=["data/metadata_cache/topics"], step="sd-build-catalogue")
     # The denominator is what the site SERVES, not what it lists.
     #
     # The catalogue lists 9,781 and 25 of those 404 -- the audit's first
@@ -505,7 +507,7 @@ def sanskritdocuments(root):
     r.artifact("inventory", "data/site_inventory.jsonl",
                inputs=["data/fulltext_cache"], step="sd-parse-site")
     r.artifact("listings", "data/site_listings.jsonl",
-               inputs=["data/metadata_cache/listings"], step="sd-parse-listings")
+               inputs=["data/metadata_cache/topics"], step="sd-parse-listings")
     r.artifact("sizes", "data/site_sizes.jsonl",
                inputs=["data/fulltext_cache"], step="sd-count-sizes")
     r.artifact("tree.json", "docs/data/tree.json",
