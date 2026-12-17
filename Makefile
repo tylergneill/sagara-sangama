@@ -214,14 +214,15 @@ ebs-audit:
 # Two tiers that do not compare anything: tier 1 builds the scrape list, tier 2
 # walks it.
 
-# Tier 1: sitemap + 87 topic pages + 20 folder pages -> the scrape list.
-#   ~108 requests, MINUTES, network.
+# Tier 1: the topic index /sanskrit/ + its topic pages (305 since 2026-12) +
+# the folder pages -> the scrape list.
+#   ~330 requests, MINUTES, network.
 sd-fetch-metadata:
 	$(MAKE) -C $(SD) fetch-metadata $(if $(ARGS),ARGS="$(ARGS)")
 
 # Rebuild that scrape list from the pages already cached, with NO NETWORK.
 # Use this to repair a lost or truncated catalogue.jsonl rather than refetching
-# 87 pages that are sitting on disk.
+# pages that are sitting on disk.
 #   ~1s, offline.
 sd-build-catalogue:
 	$(MAKE) -C $(SD) build-catalogue
@@ -302,7 +303,7 @@ steps:
 	@echo "      make ebs-fetch-text       hours      budget by MAX_REQUESTS"
 	@echo
 	@echo "    Sanskrit Documents -- two tiers, list then walk"
-	@echo "      make sd-fetch-metadata    minutes    ~108 requests"
+	@echo "      make sd-fetch-metadata    minutes    ~330 requests"
 	@echo "      make sd-fetch-text        ~5.4h      ~9,781 requests"
 	@echo
 	@echo "  ======================================================================"
